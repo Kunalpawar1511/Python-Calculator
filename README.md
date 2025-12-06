@@ -19,7 +19,8 @@ A simple and clean calculator built using *Python Tkinter GUI*.
 ---
 
 ### 📷 Screenshot
-(Add your screenshot here)
+<img width="432" height="583" alt="Screenshot Calculator" src="https://github.com/user-attachments/assets/e5cffa77-52d7-4e5b-8c65-fa807256ed4e" />
+
 
 ---
 
@@ -28,4 +29,5 @@ A simple and clean calculator built using *Python Tkinter GUI*.
 2. Download the project files
 3. Run using this command:
 ```bash
+
 python calculator.py
